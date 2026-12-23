@@ -14,9 +14,9 @@ This repository uses GitHub Actions to automatically update the `ages.json` and 
 
 > Updates Ages :
 
-## Last updated: December 23, 2026 at 5:12:33 AM (Denpasar, WITA Time (UTC+8))
+## Last updated: December 24, 2026 at 5:00:07 AM (Denpasar, WITA Time (UTC+8))
 
 - Galebino (Age: 2 years, 8 months, 26 days, 23 hours - Passed away)
-- Thao (Age: 1 years, 9 months, 10 days, 16 hours)
-- Lua Fuzza (Age: 1 years, 9 months, 10 days, 16 hours)
-- Ziggy (Age: 0 years, 6 months, 6 days, 5 hours)
+- Thao (Age: 1 years, 9 months, 11 days, 15 hours)
+- Lua Fuzza (Age: 1 years, 9 months, 11 days, 15 hours)
+- Ziggy (Age: 0 years, 6 months, 7 days, 5 hours)
