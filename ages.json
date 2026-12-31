@@ -20,8 +20,8 @@
         "age": {
           "years": 0,
           "months": 6,
-          "days": 14,
-          "hours": 8
+          "days": 15,
+          "hours": 6
         }
       }
     ],
@@ -32,8 +32,8 @@
         "age": {
           "years": 1,
           "months": 9,
-          "days": 18,
-          "hours": 18
+          "days": 19,
+          "hours": 16
         }
       },
       {
@@ -42,8 +42,8 @@
         "age": {
           "years": 1,
           "months": 9,
-          "days": 18,
-          "hours": 18
+          "days": 19,
+          "hours": 16
         }
       }
     ]
